@@ -5,3 +5,5 @@ _archive/
 Jacobian/jacobian_logs/
 spectual_project/experiment_results/
 spectual_project/spectral_logs/
+spectual_project/__pycache__/
+spectual_project/jacobian/__pycache__/
